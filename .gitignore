@@ -1,0 +1,4 @@
+target/
+# Advent of Code asks people not to share puzzle inputs or puzzle text
+input.txt
+question*.txt
