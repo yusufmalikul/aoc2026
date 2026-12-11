@@ -29,6 +29,14 @@ fn main() {
 	println!("{}", n1*n2*n3);
 	//let jawaban = daftar[0].0 * daftar[1].0 * daftar[2].0;
 	//println!("{}", jawaban);
+	
+	// part 2
+	daftar.sort_by(|a,b| a.1.cmp(&b.1));
+	println!("{:?}", daftar);
+	let n1: u32 = daftar[0].0.parse().unwrap();
+	let n2: u32 = daftar[1].0.parse().unwrap();
+	let n3: u32 = daftar[2].0.parse().unwrap();
+	println!("{}", n1*n2*n3);
 }
 
 
